@@ -1,0 +1,10 @@
+.DS_Store
+.local/
+tmp/
+__pycache__/
+*.pyc
+*.zip
+site/.openai/
+node_modules/
+.env
+.env.*

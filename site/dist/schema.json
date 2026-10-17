@@ -1,0 +1,279 @@
+[
+  {
+    "name": "members",
+    "count": 13,
+    "columns": [
+      {
+        "name": "member_id",
+        "type": "INTEGER",
+        "primary": true
+      },
+      {
+        "name": "name",
+        "type": "TEXT",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "name": "locations",
+    "count": 4,
+    "columns": [
+      {
+        "name": "location_id",
+        "type": "TEXT",
+        "primary": true
+      },
+      {
+        "name": "building",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "space",
+        "type": "TEXT",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "name": "badge_events",
+    "count": 55,
+    "columns": [
+      {
+        "name": "badge_event_id",
+        "type": "TEXT",
+        "primary": true
+      },
+      {
+        "name": "source_event_id",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "member_id",
+        "type": "INTEGER",
+        "primary": false
+      },
+      {
+        "name": "location_id",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "event_time",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "direction",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "ingested_at",
+        "type": "TEXT",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "name": "slack_messages",
+    "count": 64,
+    "columns": [
+      {
+        "name": "message_id",
+        "type": "TEXT",
+        "primary": true
+      },
+      {
+        "name": "member_id",
+        "type": "INTEGER",
+        "primary": false
+      },
+      {
+        "name": "channel",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "sent_at",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "thread_id",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "body",
+        "type": "TEXT",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "name": "git_commits",
+    "count": 28,
+    "columns": [
+      {
+        "name": "commit_id",
+        "type": "TEXT",
+        "primary": true
+      },
+      {
+        "name": "author_member_id",
+        "type": "INTEGER",
+        "primary": false
+      },
+      {
+        "name": "committed_at",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "repository",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "file_path",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "message",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "diff",
+        "type": "TEXT",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "name": "job_runs",
+    "count": 54,
+    "columns": [
+      {
+        "name": "job_id",
+        "type": "TEXT",
+        "primary": true
+      },
+      {
+        "name": "submitted_by_member_id",
+        "type": "INTEGER",
+        "primary": false
+      },
+      {
+        "name": "commit_id",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "job_name",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "submitted_at",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "started_at",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "requested_env",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "resolved_env",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "service_account",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "status",
+        "type": "TEXT",
+        "primary": false
+      }
+    ]
+  },
+  {
+    "name": "query_logs",
+    "count": 69,
+    "columns": [
+      {
+        "name": "ingestion_id",
+        "type": "TEXT",
+        "primary": true
+      },
+      {
+        "name": "source_event_id",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "job_id",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "event_time",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "ingested_at",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "environment",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "actor_account",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "operation",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "table_name",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "sql_text",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "status",
+        "type": "TEXT",
+        "primary": false
+      },
+      {
+        "name": "rows_affected",
+        "type": "INTEGER",
+        "primary": false
+      }
+    ]
+  }
+]

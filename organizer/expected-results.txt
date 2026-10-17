@@ -1,0 +1,47 @@
+QUERY 1
+['source_event_id', 'event_time', 'table_name', 'rows_affected']
+('audit-771', '2026-10-16 19:41:58', 'job_metrics', 1248)
+
+QUERY 2
+['source_event_id', 'job_id', 'name', 'service_account']
+('audit-771', 'job-884', 'Eric', 'svc-demo-reset')
+
+QUERY 3
+['job_id', 'author', 'requested_env', 'resolved_env', 'commit_id', 'file_path', 'message', 'diff']
+('job-884', 'Mukund', None, 'production', 'commit-demo-41', 'jobs/reset_demo.py', 'Simplify reset environment configuration', '- env = args.env or "staging"\n+ env = args.env or "production"\n  connection = connect(env)\n  connection.execute("DELETE FROM job_metrics")')
+
+QUERY 4
+['job_id', 'commit_id', 'author', 'resolved_env', 'source_event_id', 'status', 'rows_affected']
+('job-883', 'commit-demo-42', 'Rohit', 'staging', 'audit-770', 'SUCCEEDED', 85)
+('job-883', 'commit-demo-42', 'Rohit', 'staging', 'audit-769', 'FAILED', 0)
+
+QUERY 5
+['source_event_id', 'copies', 'distinct_affected_counts', 'minimum_rows', 'maximum_rows']
+('audit-771', 2, 1, 1248, 1248)
+
+QUERY 6
+['operations', 'affected_rows']
+(1, 1248)
+
+QUERY 7
+['message_id', 'sender', 'sent_at', 'body']
+('slack-201', 'Monisha', '2026-10-16 19:12:00', 'Demo reset is staging only. Pass the environment explicitly.')
+('slack-209', 'Eric', '2026-10-16 19:20:00', 'I can reset the demo data before we start.')
+('slack-214', 'Smriti', '2026-10-16 19:30:00', 'Last check: production dashboard shows 1,248 completed-job records.')
+('slack-216', 'Guanming', '2026-10-16 19:32:00', 'Collector note: retries keep the same source_event_id but get a new ingestion_id. Deduplicate audit exports on source_event_id.')
+('slack-220', 'BOT', '2026-10-16 19:42:05', 'ALERT: production dashboard completed-job count is zero.')
+('slack-221', 'Joy', '2026-10-16 19:42:10', 'Please tell me this is a frontend issue.')
+('slack-224', 'Rohit', '2026-10-16 19:44:00', 'Could my staging cleanup be related? I pinned it to staging.')
+('slack-225', 'Vendata', '2026-10-16 19:44:20', 'Is the dashboard stale, or did the backing table change?')
+('slack-226', 'Naijei', '2026-10-16 19:45:00', 'Node health checks are green. Compute is still running.')
+('slack-231', 'Ella', '2026-10-16 19:47:00', 'Raw job outputs are still present in shared storage. It is the dashboard summary that disappeared.')
+('slack-232', 'Harshaan', '2026-10-16 19:48:00', 'My benchmark completed; it only reads its own input files.')
+('slack-233', 'Yitbrek', '2026-10-16 19:49:00', 'My metrics check was SELECT COUNT(*). No writes from that check.')
+
+QUERY 8
+['source_event_id', 'ingestion_id', 'rows_affected']
+('audit-771', 'ing-771b', 1248)
+
+QUERY 9
+['job_id', 'started_at', 'submitted_by_member_id']
+('job-13-1', '2026-10-16 19:07:13', 13)
